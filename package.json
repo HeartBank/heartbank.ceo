@@ -9,7 +9,7 @@
   "scripts": {
     "dev": "vite",
     "start": "vite",
-    "prebuild": "node scripts/check-brand.mjs && node --check static/sw.js",
+    "prebuild": "node scripts/check-brand.mjs && node --check static/sw.js && node scripts/check-clauses.mjs --dir legal && node scripts/legal-pages.mjs --host heartbank.ceo --pages static --check",
     "build": "vite build",
     "preview": "vite preview",
     "check:brand": "node scripts/check-brand.mjs",
