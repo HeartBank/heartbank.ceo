@@ -1,8 +1,8 @@
 # Privacy policy
 
-Draft of 28 November 2026.
+Draft of 30 November 2026.
 
-This policy covers heartbank.ceo, the Office of the CEO of HeartBank® and its franchise page; the shops at thank.heartbank.ceo and each shop's own address have their own policy. It is run by the organization that will be named in the final version. **Contact:** miss.aquarius@heartbank.ceo
+This policy covers heartbank.ceo, the Office of the CEO of HeartBank® and its franchise page; the shops at thank.heartbank.ceo and each shop's own address have their own policy. It is run by Nhia Kou LLC. **Contact:** miss.aquarius@heartbank.ceo
 
 HeartBank® is a planetary data bank of gratitude. It is not a chartered bank or financial institution; it does not provide banking services, hold deposits, or extend credit. Nothing is paid on this site; in HeartBank's apps, money travels on regulated payment rails operated by licensed banks (KHQR), straight between people's own bank accounts, and HeartBank never holds it.
 
