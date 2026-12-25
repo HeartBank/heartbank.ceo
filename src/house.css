@@ -109,6 +109,11 @@ html:lang(km) :is(.not h2, .not h3, .seats b) { line-height: 1.55; }
 .end .low { background: var(--footbg); padding: 24px max(24px, calc((100vw - 1200px) / 2)) 48px; }
 .end a { color: #bff0cf; text-decoration: underline; text-underline-offset: 3px; display: inline-block; padding: 6px 0; }
 @media (min-width: 900px) { .end .foot { height: 300px; } }
+/* the lamps: a pair stands only where its whole glow fits, so a screen's edge never cuts one */
+.foot .p1, .foot .p2, .foot .p3 { display: none; }
+@media (min-width: 960px) { .foot .p0 { display: none; } .foot .p1 { display: inline; } }
+@media (min-width: 1700px) { .foot .p2 { display: inline; } }
+@media (min-width: 2480px) { .foot .p3 { display: inline; } }
 
 @media (prefers-reduced-motion: no-preference) {
     .front .steam { animation: h-steam 4.6s ease-in-out calc(var(--k) * -1.3s) infinite; }
