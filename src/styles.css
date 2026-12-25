@@ -31,6 +31,7 @@
  *   silently swap this site's colour. The two values `.beating` reads are restated below instead.
  */
 @import "./brand/motion.css";
+@import "./house.css";
 
 /*
  * ⭐ DARK FOLLOWS THE OPERATING SYSTEM, AND NOTHING ELSE. The site ships no script that could

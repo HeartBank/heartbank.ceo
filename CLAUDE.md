@@ -27,7 +27,7 @@ shops app.
 
 ```
 index.html            /         the Office — first built from demo.heartbank.ceo/Main.dc.html; now edited here
-office/index.html     /office/     the Office-of-the-CEO essay (no artboard: composed from the tokens)
+office/index.html     /office/     the Office-of-the-CEO essay
 franchise/index.html  /franchise/  the franchise arm — B-Tag™, B-Affiliate/B-Member, the pricing CEO
 km/…/index.html       /km/, /km/office/, /km/franchise/ — the same pages in Khmer (2026-11-22), OUR DRAFT until a native
                       reader approves it (/khmer-review), made from the English pages run by run: keep the two in step
@@ -65,12 +65,18 @@ and face reaches the build through `@theme` in `src/styles.css`: change it there
 `text-4xl`, `rounded-2xl`, `gray-200`) — another design system's numbers produce a page that looks
 *nearly* right, which is the hardest failure to see.
 
-- ⭐ The illustrations in `index.html` were the artboard's own SVG, lifted verbatim; edit them here now. ⛔ The office scene is empty on purpose — no face,
-  avatar or portrait.
-- ⚠️ `/office/` and `/franchise/` have **no artboard**: they are composed from the existing tokens and the home page's own
-  devices. ⛔ No new numbers there.
+- ⭐⭐ **The drawings and the look (2026-12-25).** One place: a shophouse on a morning street, lamp-lit in the dark theme. Upstairs
+  the office, its doors open and its chair empty; downstairs the shops, where people hand things to each other.
+  - `art/shophouse.py` draws everything → `src/art/*.svg` (put into the pages by the `<!--#art name-->` directive) and
+    `static/art/*.svg` (picture files for Terms and Privacy). ⛔ Never edit an SVG: change the generator and run it.
+  - `src/house.css` = the hours of the day (variables, light and dark), the page around the drawing, and the motion.
+  - ⛔ **The office is empty on purpose, in every drawing**: no person, face, avatar or portrait in it. The people are in the
+    street and the shops.
+  - The front page's scene moves by itself, so it carries a Pause button (`static/scene.js`); it rests when out of sight, and
+    under reduced motion nothing moves and the button is gone. The inner pages' pictures are still.
+- `/office/` and `/franchise/` are long reads: a picture, then one column of text at the site's type scale.
 - ⭐ Dark mode follows the OS via `@media (prefers-color-scheme: dark)` — there is no toggle and no
-  script to stamp a class. The dark palette is derived from the light one, not redrawn.
+  script to stamp a class. In the drawings, dark is the same street after nightfall.
 - ⛔ **Tailwind's sources are NAMED in `styles.css`, not detected** — detection honours `.gitignore`
   only inside a git repository, and a build from a fresh copy scanned `node_modules/` (63 kB of
   unused utilities). A new file that carries class names must be added to the `@source` list.

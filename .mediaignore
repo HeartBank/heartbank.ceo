@@ -1,0 +1,4 @@
+# Drawings written by art/shophouse.py: source as SVG markup, made in code, not a rendered picture, and SVG has no packet the
+# media stamp can write (the precedent: missaquarius.com's art/*.svg).
+src/art/*.svg
+static/art/*.svg
