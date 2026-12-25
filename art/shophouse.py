@@ -254,8 +254,11 @@ def mo_pool(): return mon(shade(90,122,70,9)+g(90,122,basin(1.7))+g(118,66,P("M-
 def mo_fund(): return mon(shade(90,122,46,8)+g(90,122,P("M-34 -72C-42 -50 -40 0 -26 0H26C40 0 42 -50 34 -72Z",'var(--glass)')+P("M-38 -40C-40 -18 -36 0 -26 0H26C36 0 40 -18 38 -40Q0 -32 -38 -40Z",'#47a873')+heart(-15,-37,30,'#fff6e4')+R(-36,-84,72,14,W2,5)+L("M-29 -62C-32 -46 -32 -34 -30 -26",'#fff',3,opacity='.7')))
 def mo_person(): return mon(f'<clipPath id="mp"><rect width="180" height="138" rx="0"/></clipPath><g clip-path="url(#mp)">'+g(58,196,person('mother','#e0a22e','#b97f1c',OX,OX2,{'e':(48,-154),'h':(82,-168),'nod':4}),.6)+g(140,198,person('elder','#6f8fc4','#4f6da3',OX,OX2,{'e':(38,-150),'h':(50,-166),'nod':2}),.6,flip=True)+heart(98,76,18)+'</g>')
 def foot():
-    k='f'; W,H,y=1280,230,170
-    return f'<svg class="foot" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">{defs(k)}'+far(W,y+4,21,50,104)+streetlamp(250,y+10,k,.5)+streetlamp(1010,y+10,k,.5)+tree(120,y+8,.44,1)+tree(1160,y+8,.5,2)+R(0,y,W,H-y,'var(--y1)')+g(660,y+24,bicycle(),.42)+R(0,y+34,W,H-y,'var(--footbg)')+R(0,y+28,W,7,'var(--kerb)')+'</svg>'
+    """2560 wide and seen through a window of fixed height, so a wide screen shows more street, never a cropped top.
+    The sky above the roofs is there for the lamps' glow: a lamp's light reaches 60 above its head."""
+    k='f'; W,H,y,c=2560,300,240,1280
+    o=''.join(streetlamp(c+x,y+10,k,.5) for x in (-1170,-780,-390,390,780,1170))+''.join(tree(c+x,y+8,s,i%3) for i,(x,s) in enumerate(((-990,.5),(-560,.44),(530,.5),(960,.44))))
+    return f'<svg class="foot" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">{defs(k)}'+far(W,y+4,21,50,104)+o+R(0,y,W,H-y,'var(--y1)')+g(c+20,y+24,bicycle(),.42)+R(0,y+34,W,H-y,'var(--footbg)')+R(0,y+28,W,7,'var(--kerb)')+'</svg>'
 def look(dark):
     css=(ROOT/'src/house.css').read_text(); b=re.search(r'@media \(prefers-color-scheme: dark\) \{\s*:root \{(.*?)\n    \}' if dark else r'\n:root \{(.*?)\n\}',css,re.S)[1]
     return dict(re.findall(r'(--[\w-]+): ([^;]+);',b))
