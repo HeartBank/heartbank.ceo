@@ -255,9 +255,10 @@ def mo_fund(): return mon(shade(90,122,46,8)+g(90,122,P("M-34 -72C-42 -50 -40 0 
 def mo_person(): return mon(f'<clipPath id="mp"><rect width="180" height="138" rx="0"/></clipPath><g clip-path="url(#mp)">'+g(58,196,person('mother','#e0a22e','#b97f1c',OX,OX2,{'e':(48,-154),'h':(82,-168),'nod':4}),.6)+g(140,198,person('elder','#6f8fc4','#4f6da3',OX,OX2,{'e':(38,-150),'h':(50,-166),'nod':2}),.6,flip=True)+heart(98,76,18)+'</g>')
 def foot():
     """2560 wide and seen through a window of fixed height, so a wide screen shows more street, never a cropped top.
-    The sky above the roofs is there for the lamps' glow: a lamp's light reaches 60 above its head."""
+    The sky above the roofs is there for the lamps' glow: a lamp's light reaches 60 around its head,
+    and each pair (p0 to p3, house.css) stands only where the screen is wide enough for all of it."""
     k='f'; W,H,y,c=2560,300,240,1280
-    o=''.join(streetlamp(c+x,y+10,k,.5) for x in (-1170,-780,-390,390,780,1170))+''.join(tree(c+x,y+8,s,i%3) for i,(x,s) in enumerate(((-990,.5),(-560,.44),(530,.5),(960,.44))))
+    o=''.join(g(0,0,streetlamp(c-x,y+10,k,.5)+streetlamp(c+x,y+10,k,.5),cls=n,k=0) for n,x in (('p0',170),('p1',390),('p2',780),('p3',1170)))+''.join(tree(c+x,y+8,s,i%3) for i,(x,s) in enumerate(((-990,.5),(-560,.44),(530,.5),(960,.44))))
     return f'<svg class="foot" viewBox="0 0 {W} {H}" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">{defs(k)}'+far(W,y+4,21,50,104)+o+R(0,y,W,H-y,'var(--y1)')+g(c+20,y+24,bicycle(),.42)+R(0,y+34,W,H-y,'var(--footbg)')+R(0,y+28,W,7,'var(--kerb)')+'</svg>'
 def look(dark):
     css=(ROOT/'src/house.css').read_text(); b=re.search(r'@media \(prefers-color-scheme: dark\) \{\s*:root \{(.*?)\n    \}' if dark else r'\n:root \{(.*?)\n\}',css,re.S)[1]
