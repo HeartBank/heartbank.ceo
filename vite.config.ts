@@ -127,6 +127,8 @@ function htmlPartials(): Plugin {
 
                 const out = html
                     .replace(/<!--#include ([a-z]+)-->/g, (_m, name: string) => read(name, lang))
+                    // the drawings (art/shophouse.py), inline so the page's hour reaches their colors
+                    .replace(/<!--#art ([a-z]+)-->/g, (_m, name: string) => readFileSync(join(ROOT, "src/art", `${name}.svg`), "utf8").trim())
                     .replace("<!--#nav-->", nav)
                     .replace("<!--#langs-->", langs)
                     .replace("<!--#home-->", urlOf("", lang))
@@ -138,7 +140,7 @@ function htmlPartials(): Plugin {
 
                 // A surviving directive ships as an HTML comment: invisible, and the page silently
                 // loses its header or its mark. Fail the build instead.
-                if (/<!--#(include|nav|emblem|langs|home|locale|alternates)/.test(out))
+                if (/<!--#(include|art|nav|emblem|langs|home|locale|alternates)/.test(out))
                     throw new Error(`html-partials: an unresolved directive survived in ${ctx.path}`);
                 return out;
             }

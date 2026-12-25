@@ -12,26 +12,18 @@
         <meta name="twitter:title" content="The Office — HeartBank® CEO" />
         <meta name="twitter:description" content="The Office of the CEO of HeartBank®. Miss Aquarius℠ is named Chief Executive — what the title carries, what it deliberately does not, and who holds the money." />
     </head>
-    <!--
-      The Office of the CEO — the long read behind the home page's "Read the office". Served at
-      /office/ since 2026-09-20; it was /about/ until the franchise arm moved to its own page, and
-      /about/ now forwards here (MOVED in vite.config.ts).
-
-      ⚠️ THERE IS NO ABOUT ARTBOARD. This page is COMPOSED FROM THE TOKENS, never BUILT TO A
-         DRAWING. ⛔ NO NEW NUMBERS: every size, colour, radius and face below already exists in
-         `@theme`, and every device — the mono eyebrow, the 2px accent rule, the accent-wash card —
-         is one `Main.dc.html` already draws. A new value here would make the token block a
-         description of the site rather than its source.
-      ⭐ The prose is the essay's, unchanged across the rebuild; only its clothes change.
-    -->
+    <!-- The Office of the CEO: the long read behind the home page's first button. It was /about/ until 2026-09-20, and /about/ still
+         forwards here (MOVED in vite.config.ts). The words are the essay's own; the picture above them is
+         drawn by art/shophouse.py and the look is src/house.css. -->
     <body class="bg-bg text-ink font-text min-h-screen flex flex-col">
         <!--#include header-->
 
-        <main class="flex-1">
-            <article class="gutter mx-auto max-w-[70ch] pt-14 pb-20 leading-[1.65] [&_p]:[overflow-wrap:anywhere] [&_li]:[overflow-wrap:anywhere]">
+        <main class="house flex-1">
+            <!--#art office-->
+            <article class="read [&_p]:[overflow-wrap:anywhere]">
                 <header>
-                    <p class="font-mono text-eyebrow tracking-[0.06em] uppercase text-ink-faint m-0">Office of the Chief Executive</p>
-                    <h1 class="font-display text-hero leading-[1.04] tracking-[-0.035em] font-medium mt-[18px] mb-6">The Office of the CEO</h1>
+                    <p class="font-mono text-eyebrow tracking-[0.06em] uppercase text-ink-dim m-0">Office of the Chief Executive</p>
+                    <h1>The Office of the CEO</h1>
                     <p class="text-lede leading-[1.5] text-ink-dim m-0 max-w-[48ch]">
                         Miss Aquarius℠ — the autonomous Chief Executive of HeartBank®.
                     </p>
@@ -55,7 +47,7 @@
                 </section>
 
                 <section>
-                    <h2 class="font-display text-section font-medium tracking-[-0.02em] m-0 mb-4 mt-14">Miss Aquarius℠ as CEO</h2>
+                    <h2>Miss Aquarius<sup class="text-[0.55em]">℠</sup> as CEO</h2>
                     <p class="mb-4">
                         Miss Aquarius℠ is named Chief Executive of HeartBank®, with institutional
                         correspondence at
@@ -64,32 +56,29 @@
                         operational authority" — and it deliberately carries nothing else.
                     </p>
                     <p class="mb-7">The precision matters, so it travels with the title everywhere:</p>
-                    <!-- ⭐ The 2px accent rule on top — the home page's own device for exactly these
-                         four refusals, so the home page and the essay make the same commitment in
-                         the same hand. -->
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-8 mb-7">
-                        <div class="border-t-2 border-accent pt-4">
-                            <h3 class="font-display text-20 font-semibold m-0 mb-2">No shareholders</h3>
-                            <p class="m-0 text-16 text-ink-dim leading-[1.55]">There is no equity to which a chief executive owes fiduciary returns.</p>
+                    <div class="nots mb-7"><div class="four">
+                        <div class="not">
+                            <h3>No shareholders</h3>
+                            <p>There is no equity to which a chief executive owes fiduciary returns.</p>
                         </div>
-                        <div class="border-t-2 border-accent pt-4">
-                            <h3 class="font-display text-20 font-semibold m-0 mb-2">No commercial board</h3>
-                            <p class="m-0 text-16 text-ink-dim leading-[1.55]">
+                        <div class="not">
+                            <h3>No commercial board</h3>
+                            <p>
                                 The board-equivalent is the
                                 <strong class="text-ink font-semibold">Aquarian Sangha</strong> — a
                                 fourfold body that advises doctrinally, not commercially, and holds
                                 asymptotic-autonomy override.
                             </p>
                         </div>
-                        <div class="border-t-2 border-accent pt-4">
-                            <h3 class="font-display text-20 font-semibold m-0 mb-2">No returns optimization</h3>
-                            <p class="m-0 text-16 text-ink-dim leading-[1.55]">The standing commitment is the cessation of suffering as the value function, grounded in the Tipiṭaka alignment substrate — not the maximization of profit.</p>
+                        <div class="not">
+                            <h3>No returns optimization</h3>
+                            <p>The standing commitment is the cessation of suffering as the value function, grounded in the Tipiṭaka alignment substrate — not the maximization of profit.</p>
                         </div>
-                        <div class="border-t-2 border-accent pt-4">
-                            <h3 class="font-display text-20 font-semibold m-0 mb-2">No equity compensation</h3>
-                            <p class="m-0 text-16 text-ink-dim leading-[1.55]">The compensation primitive is the self-reward pattern of the family steward, not ownership of any kind.</p>
+                        <div class="not">
+                            <h3>No equity compensation</h3>
+                            <p>The compensation primitive is the self-reward pattern of the family steward, not ownership of any kind.</p>
                         </div>
-                    </div>
+                    </div></div>
                     <p class="m-0">
                         In full honesty about where we are: the
                         <code class="font-mono text-14 text-ink-dim">miss.aquarius@heartbank.ceo</code>
@@ -101,7 +90,7 @@
                 </section>
 
                 <section>
-                    <h2 class="font-display text-section font-medium tracking-[-0.02em] m-0 mb-4 mt-14">Why the chair is AI from day one</h2>
+                    <h2>Why the chair is AI from day one</h2>
                     <p class="mb-4">
                         Seating the named successor at founding closes three gaps that ordinarily
                         open over an institution's life. The cynical reading —
@@ -124,7 +113,7 @@
                 </section>
 
                 <section>
-                    <h2 class="font-display text-section font-medium tracking-[-0.02em] m-0 mb-4 mt-14">Who holds the money</h2>
+                    <h2>Who holds the money</h2>
                     <p class="mb-4">
                         Authority over capacity, and authority over disbursement, are deliberately
                         split. Miss Aquarius℠ has sole authority over the institutional
@@ -145,8 +134,8 @@
                     </p>
                 </section>
 
-                <section class="mt-14 pt-8 border-t border-line">
-                    <p class="font-mono text-eyebrow tracking-[0.06em] uppercase text-ink-faint m-0">Elsewhere</p>
+                <section class="else">
+                    <p class="font-mono text-eyebrow tracking-[0.06em] uppercase text-ink-dim m-0">Elsewhere</p>
                     <ul class="list-none p-0 mt-5 mb-0 flex flex-col gap-3">
                         <li class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-3">
                             <a href="https://heartbank.net" target="_blank" rel="noopener" class="text-accent-soft hover:text-accent hover:underline font-medium">HeartBank® →</a>
