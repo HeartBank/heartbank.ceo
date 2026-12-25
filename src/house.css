@@ -35,7 +35,7 @@
 .front h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(34px, 9.6vw, 40px); line-height: 1.05; letter-spacing: -.02em; margin: 12px 0 14px; max-width: 13ch; }
 .front .say > p { color: var(--color-ink); }
 .front .eyebrow { opacity: .82; }
-.front .scene { width: 100%; height: auto; }
+.front .scene { width: 100%; height: auto; will-change: transform; }
 .front .scene.wide { display: none; }
 .go { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 10px 24px; border-radius: 999px; font-weight: 600; box-sizing: border-box; max-width: 100%; overflow-wrap: anywhere; }
 .go.main { background: var(--color-accent); color: var(--color-accent-ink); }
@@ -43,7 +43,8 @@
 .scene-btn { position: absolute; right: 14px; bottom: 14px; z-index: 2; min-height: 44px; min-width: 44px; padding: 6px 18px; border: 0; border-radius: 999px; background: rgba(26, 24, 44, .82); color: #fdf8ff; font: 600 14px/1.4 var(--font-text); cursor: pointer; }
 html:lang(km) .front h1 { font-size: clamp(27px, 7.6vw, 32px); line-height: 1.45; }
 @media (min-width: 640px) { .front { border-radius: 40px; } .front .scene.narrow { display: none; } .front .scene.wide { display: block; } .front .say { padding: 44px 44px 0; } }
-@media (min-width: 1040px) {
+/* below this the words would touch the house, so the street stands under them */
+@media (min-width: 1200px) {
     .front { min-height: 700px; }
     .front .scene.wide { position: absolute; inset: 0; height: 100%; }
     .front .say { width: 46%; max-width: 540px; padding: 56px 0 0 56px; }
@@ -87,7 +88,7 @@ html:lang(km) .front h1 { font-size: clamp(27px, 7.6vw, 32px); line-height: 1.45
 @media (min-width: 1140px) { .money { border-radius: 40px; padding: 52px 56px; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 48px; } }
 
 /* the long reads: a picture, then one column */
-.strip { width: 100%; height: 230px; border-radius: 32px; }
+.strip { width: 100%; height: 230px; border-radius: 32px; will-change: transform; }
 .read { padding: 0 clamp(12px, 3vw, 24px) 72px; max-width: 680px; margin: 0 auto; line-height: 1.7; }
 .read > header { padding-top: 40px; }
 .read h1 { font: 600 40px/1.1 var(--font-display); letter-spacing: -.02em; margin: 12px 0 16px; }
