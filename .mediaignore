@@ -2,3 +2,6 @@
 # media stamp can write (the precedent: missaquarius.com's art/*.svg).
 src/art/*.svg
 static/art/*.svg
+# The browser tab icon: the logo's vector paths, copied from brand.333.eco/logos by MA's shared tool. An SVG cannot carry the media stamp;
+# every PNG drawn from it is stamped (register M-0074).
+static/assets/favicon.svg
